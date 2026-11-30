@@ -1,2 +1,38 @@
-# nextknowledge
-Independent NextLife product workspace: nextknowledge.
+# NextKnowledge
+
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> This private repository is initialized from the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
+>
+> [Source specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextKnowledge/README.md) · [Planning and analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextKnowledge)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Repository and module dependencies
+
+- **Independent product repository:** [NextKnowledge](https://github.com/human-centered-computing/nextknowledge)
+- [Framework repository catalog](https://github.com/human-centered-computing/nextlife-framework/blob/main/README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- [NextSearch](https://github.com/human-centered-computing/nextsearch) · [Framework specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextSearch/README.md)
+- [NextDocs](https://github.com/human-centered-computing/nextdocs) · [Framework specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextDocs/README.md)
+- [NextAI](https://github.com/human-centered-computing/nextai) · [Framework specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAI/README.md)
+
+## Purpose
+
+NextKnowledge is the NextLife application workspace for knowledge bases, institutional information discovery, and reusable guidance.
+
+## Design and acceptance criteria (proposed)
+
+Specify source provenance, ownership, access boundaries and revision history. Distinguish reviewed institutional knowledge from unverified claims.
+
+## Architecture
+
+Application-specific configuration, interfaces, and integrations belong here. Shared open-source Core components should remain independently versioned and be referenced through the central [Core catalog](https://github.com/human-centered-computing/nextlife-framework/blob/main/Core/README.md), rather than copied into this module.
+
+## Existing work
+
+The personal NextLife repository contains an [existing NextKnowledge app workspace](https://github.com/muratdelen/NextLife/tree/main/apps/NextKnowledge). It is a reference for later assessment and migration; **its source code and configuration have not been copied here**. Review dependencies, licenses, privacy, and secrets before any migration.
+
+**Status:** Documentation scaffold only; this repository does not yet contain the migrated application implementation.
